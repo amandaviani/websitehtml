@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 150" role="img" aria-labelledby="title desc">
+<title id="title">Dzal Kaf Ro’</title><desc id="desc">Logo Dzal Kaf Ro’, homemade and frozen food.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c94b19"/><stop offset="1" stop-color="#912604"/></linearGradient></defs>
+<g transform="translate(8 8)">
+ <circle cx="67" cy="67" r="62" fill="url(#g)"/>
+ <circle cx="67" cy="67" r="53" fill="none" stroke="#ffe9d9" stroke-width="2.2"/>
+ <path d="M35 34h24c15 0 23 8 23 20 0 8-4 14-11 17 10 2 16 9 16 20 0 14-10 23-27 23H35z" fill="#fff8ef"/>
+ <path d="M48 46v34h11c8 0 12-5 12-11s-4-10-12-10H48m0 32v13h13c9 0 14-4 14-11s-5-11-14-11H48" fill="url(#g)"/>
+ <path d="M90 28c8-9 19-10 27-7-3 11-11 18-23 18" fill="#f4c27b"/>
+ <path d="M95 42c-2 8-7 13-14 17" fill="none" stroke="#f4c27b" stroke-width="3" stroke-linecap="round"/>
+ <path d="M91 22c4-5 5-9 4-13M103 23c5-5 7-10 7-15" fill="none" stroke="#fff0dc" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<text x="155" y="72" font-family="Georgia, 'Times New Roman', serif" font-size="49" font-weight="700" letter-spacing="-.8" fill="#a93400">DZAL KAF RO’</text>
+<path d="M158 88h360" stroke="#e9b48f" stroke-width="2"/>
+<text x="160" y="116" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="4.1" fill="#80645a">HOMEMADE &amp; FROZEN</text>
+</svg>
